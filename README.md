@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,ubuntu,scala,matlab,pytorch,mysql,docker" />
+  <img src="https://skillicons.dev/icons?i=py,c,ubuntu,matlab,pytorch,mysql,docker" />
 </div>
 
 <!--
