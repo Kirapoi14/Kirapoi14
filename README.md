@@ -7,7 +7,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://count.getloli.com/@:kirapoi14?theme=gelbooru" height="180" alt=":name" />
+  <img src="https://count.getloli.com/@:kiote?theme=original-new" height="180" alt=":name" />
 </div>
 
 ## 🛠️ Tech Stack
