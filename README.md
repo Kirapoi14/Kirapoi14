@@ -7,13 +7,13 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://count.getloli.com/@:kiote?theme=original-new" height="180" alt=":name" />
+  <img src="https://count.getloli.com/@:kiote?theme=booru-qualityhentais" height="180" alt=":name" />
 </div>
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,ubuntu,matlab,stackoverflow,mysql,docker" />
+  <img src="https://skillicons.dev/icons?i=py,c,ubuntu,haskell,matlab,mysql,docker" />
 </div>
 
 <!--
